@@ -1,0 +1,17 @@
+{
+  "watch": [
+    "server.js",
+    "routes",
+    "models"
+  ],
+  "ext": "js,json",
+  "ignore": [
+    "**/*.tsx",
+    "**/*.ts",
+    "../app/**",
+    "../components/**",
+    "../node_modules/**"
+  ]
+}
+
+

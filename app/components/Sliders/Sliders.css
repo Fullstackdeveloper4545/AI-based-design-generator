@@ -1,0 +1,102 @@
+/* budget */
+.budget-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  cursor: pointer;
+  outline: none;
+  height: 3px;
+  background: #ccc;
+}
+
+.budget-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 45px;
+  width: 50px;
+  background-image: url("/end_budget.png");
+  background-size: cover;
+  transition: 0.2s ease-in-out;
+  transform: translate(0px, -30px);
+}
+
+.budget-slider::-moz-range-thumb {
+  height: 45px;
+  width: 50px;
+  background-image: url("/end_budget.png");
+  background-size: cover;
+  transition: 0.2s ease-in-out;
+  transform: translate(0px, -30px);
+}
+
+/* deadline */
+.deadline-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  cursor: pointer;
+  outline: none;
+  height: 3px;
+  background: #ccc;
+}
+
+.deadline-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 40px;
+  width: 30px;
+  background-image: url("/running_man.png");
+  background-size: cover;
+  transition: 0.2s ease-in-out;
+  transform: translate(0px, -25px);
+}
+
+.deadline-slider::-moz-range-thumb {
+  height: 30px;
+  width: 30px;
+  background-image: url("/running_man.png");
+  background-size: cover;
+  transition: 0.2s ease-in-out;
+  transform: translate(-12px, -25px);
+  transform: translateY(-5px);
+}
+
+/* size */
+.size-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  cursor: pointer;
+  outline: none;
+  height: 3px;
+  background: #ccc;
+}
+
+.size-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 79px;
+  width: 39px;
+  background-image: url("/righthand.png");
+  background-size: cover;
+  background-color: white;
+  transition: 0.2s ease-in-out;
+  transform: translate(5px, -30px);
+}
+
+.size-slider::-moz-range-thumb {
+  height: 30px;
+  width: 30px;
+  background-image: url("/righthand.png");
+  background-size: cover;
+  transition: 0.2s ease-in-out;
+  transform: translate(5px, -30px);
+}
+
+.budget-slider::-webkit-slider-thumb,
+.deadline-slider::-webkit-slider-thumb,
+.size-slider::-webkit-slider-thumb {
+  border: none; /* Remove any borders */
+  box-shadow: none; /* Remove default shadow */
+}
+

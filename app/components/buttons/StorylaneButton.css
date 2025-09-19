@@ -1,0 +1,46 @@
+body {
+    min-height: 100vh;
+    font-family: 'Inter', Arial, sans-serif;
+    background-color: #020112;
+    margin: 0;
+    display: flex;
+    flex-direction: column; /* Allows stacking content vertically */
+  }
+  
+  .container {
+    display: flex;
+    justify-content: center; /* Centers the button horizontally */
+    align-items: center;    /* Centers the button vertically */
+    height: 100vh;          /* Ensures the container takes up full viewport height */
+  }
+  
+  .glow-button {
+    --button-background: #09041e;
+    --button-color: #fff;
+    --button-shadow: rgba(33, 4, 104, 0.2);
+    --button-shine-left: rgba(120, 0, 245, 0.5);
+    --button-shine-right: rgba(200, 148, 255, 0.65);
+    --button-glow-start: #B000E8;
+    --button-glow-end: #009FFD;
+  
+    appearance: none;
+    outline: none;
+    border: none;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 11px;
+    position: relative;
+    line-height: 24px;
+    cursor: pointer;
+    color: var(--button-color);
+    padding: 10px 28px;
+    margin: 0;
+    background-color: #314358;
+    box-shadow: 0 8px 20px var(--button-shadow);
+    overflow: hidden;
+    transition: all 0.3s ease;
+  }
+  
+ 
+ 

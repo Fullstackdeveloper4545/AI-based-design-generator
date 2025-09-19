@@ -1,0 +1,94 @@
+/* users */
+.users-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  cursor: pointer;
+  outline: none;
+  height: 10px;
+  background: #ccc;
+  border-radius: 10px;
+}
+
+.users-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 25px;
+  width: 25px;
+  border-radius: 50%;
+  background-color: #2f4a73;
+  transition: 0.2s ease-in-out;
+}
+
+.users-slider::-moz-range-thumb {
+  height: 45px;
+  width: 50px;
+  transition: 0.2s ease-in-out;
+  transform: translate(0px, -30px);
+}
+
+/* srok */
+.srok-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  cursor: pointer;
+  outline: none;
+  height: 10px;
+  background: #ccc;
+  border-radius: 10px;
+}
+
+.srok-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 25px;
+  width: 25px;
+  border-radius: 50%;
+  background-color: #2f4a73;
+  transition: 0.2s ease-in-out;
+}
+
+.srok-slider::-moz-range-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 25px;
+  width: 25px;
+  border-radius: 50%;
+  background-color: #2f4a73;
+  transition: 0.2s ease-in-out;
+}
+
+
+/* support */
+.support-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  cursor: pointer;
+  outline: none;
+  height: 10px;
+  background: #ccc;
+  border-radius: 10px;
+}
+
+.support-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 25px;
+  width: 25px;
+  border-radius: 50%;
+  background-color: #2f4a73;
+  transition: 0.2s ease-in-out;
+}
+
+.support-slider::-moz-range-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 25px;
+  width: 25px;
+  border-radius: 50%;
+  background-color: #2f4a73;
+  transition: 0.2s ease-in-out;
+}
+

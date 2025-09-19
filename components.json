@@ -1,0 +1,1 @@
+﻿{\n  " \: \https://ui.shadcn.com/schema.json\,\n \style\: \default\,\n \rsc\: true,\n \tsx\: true,\n \path\: \external/shadcn/ui\,\n \aliases\: {\n \components\: \@/external/shadcn/ui\,\n \utils\: \@/lib/utils\\n },\n \tailwind\: {\n \config\: \tailwind.config.ts\,\n \css\: \app/globals.css\,\n \baseColor\: \neutral\,\n \cssVariables\: true,\n \prefix\: \\\n }\n}
